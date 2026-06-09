@@ -1,0 +1,108 @@
+<!-- Contact Section Component -->
+<section id="contacto" class="py-16">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Visítanos o Contáctanos</h2>
+            <p class="text-gray-600 text-lg">Estamos aquí para servirte</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div>
+                <h3 class="text-2xl font-semibold mb-6">Información de Contacto</h3>
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-4">
+                        <div class="bg-green-100 w-12 h-12 rounded-full flex items-center justify-center">
+                            <i class="fas fa-map-marker-alt text-green-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Dirección</h4>
+                            <p class="text-gray-600">Calle Principal #123, Barrio Centro</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-4">
+                        <div class="bg-green-100 w-12 h-12 rounded-full flex items-center justify-center">
+                            <i class="fas fa-phone text-green-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Teléfono</h4>
+                            <p class="text-gray-600">+57 1 234 5678</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-4">
+                        <div class="bg-green-100 w-12 h-12 rounded-full flex items-center justify-center">
+                            <i class="fas fa-clock text-green-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Horario</h4>
+                            <p class="text-gray-600">Lunes a Sábado: 6:00 AM - 8:00 PM</p>
+                            <p class="text-gray-600">Domingo: 7:00 AM - 2:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-4">
+                        <div class="bg-green-100 w-12 h-12 rounded-full flex items-center justify-center">
+                            <i class="fab fa-whatsapp text-green-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">WhatsApp</h4>
+                            <p class="text-gray-600">+57 300 123 4567</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-8">
+                    <h4 class="font-semibold mb-4">Síguenos en Redes</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="bg-green-600 text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-green-700 transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="bg-green-600 text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-green-700 transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="bg-green-600 text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-green-700 transition">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-2xl font-semibold mb-6">Envíanos un Mensaje</h3>
+                
+                <!-- Auth Required Message -->
+                <div id="authRequired" class="bg-yellow-50 border border-yellow-200 rounded-lg p-4 mb-6 hidden">
+                    <div class="flex items-center">
+                        <i class="fas fa-exclamation-triangle text-yellow-600 mr-3"></i>
+                        <div>
+                            <p class="text-sm text-yellow-800">Debes iniciar sesión para enviar un mensaje</p>
+                            <button onclick="showLoginModal()" class="text-yellow-600 hover:text-yellow-700 font-medium text-sm mt-1">
+                                Iniciar sesión ahora
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <form id="contactForm" class="space-y-4">
+                    <div id="nameField">
+                        <label class="block text-gray-700 text-sm font-medium mb-2">Nombre</label>
+                        <input type="text" id="contactName" placeholder="Tu nombre" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-green-600">
+                    </div>
+                    <div id="emailField">
+                        <label class="block text-gray-700 text-sm font-medium mb-2">Email</label>
+                        <input type="email" id="contactEmail" placeholder="Tu correo" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-green-600">
+                    </div>
+                    <div>
+                        <label class="block text-gray-700 text-sm font-medium mb-2">Mensaje</label>
+                        <textarea id="contactMessage" placeholder="Tu mensaje" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-green-600"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-green-600 text-white py-3 rounded-lg font-semibold hover:bg-green-700 transition">
+                        <i class="fas fa-paper-plane mr-2"></i>Enviar Mensaje
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>

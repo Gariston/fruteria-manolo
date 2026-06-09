@@ -1,0 +1,36 @@
+{
+  "source": {
+    "include": [
+      "./js/script-documented.js",
+      "./server-gmail-definitivo.js",
+      "./database.js",
+      "./emailService.js"
+    ],
+    "includePattern": "\\.(js|jsx)$",
+    "exclude": [
+      "node_modules/",
+      "frontend/",
+      "coverage/",
+      "docs/"
+    ]
+  },
+  "opts": {
+    "destination": "./docs/",
+    "recurse": true
+  },
+  "plugins": [
+    "plugins/markdown",
+    "plugins/summarize"
+  ],
+  "templates": {
+    "cleverLinks": false,
+    "monospaceLinks": false,
+    "default": {
+      "outputSourceFiles": true
+    }
+  },
+  "markdown": {
+    "hardwrap": true,
+    "idInHeadings": true
+  }
+}

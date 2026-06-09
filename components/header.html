@@ -1,0 +1,53 @@
+<!-- Header Component -->
+<header class="bg-white shadow-lg sticky top-0 z-50">
+    <nav class="container mx-auto px-6 py-4">
+        <div class="flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <i class="fas fa-apple-alt text-green-600 text-2xl"></i>
+                <h1 class="text-2xl font-bold text-gray-800">Frutería Manolo</h1>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#productos" class="text-gray-600 hover:text-green-600 transition">Productos</a>
+                <a href="#beneficios" class="text-gray-600 hover:text-green-600 transition">Beneficios</a>
+                <a href="#contacto" class="text-gray-600 hover:text-green-600 transition">Contacto</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <!-- User Menu -->
+                <div class="relative">
+                    <button id="userMenuBtn" class="flex items-center space-x-2 text-gray-600 hover:text-green-600 transition">
+                        <i class="fas fa-user-circle text-2xl"></i>
+                        <span id="userName" class="hidden md:inline text-sm">Mi Cuenta</span>
+                    </button>
+                    
+                    <!-- User Dropdown -->
+                    <div id="userDropdown" class="hidden absolute right-0 mt-2 w-64 bg-white rounded-lg shadow-xl border border-gray-200">
+                        <div id="userInfo" class="p-4 border-b border-gray-200 hidden">
+                            <p class="text-sm font-semibold text-gray-800" id="userEmail"></p>
+                        </div>
+                        <div id="authButtons" class="p-2">
+                            <button onclick="showLoginModal()" class="w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-green-50 rounded">
+                                <i class="fas fa-sign-in-alt mr-2"></i>Iniciar Sesión
+                            </button>
+                            <button onclick="showRegisterModal()" class="w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-green-50 rounded">
+                                <i class="fas fa-user-plus mr-2"></i>Registrarse
+                            </button>
+                            <hr class="my-2">
+                            <button onclick="loginWithGoogle()" class="w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-green-50 rounded">
+                                <i class="fab fa-google mr-2"></i>Continuar con Google
+                            </button>
+                        </div>
+                        <div id="userActions" class="p-2 hidden">
+                            <button onclick="logout()" class="w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-red-50 rounded">
+                                <i class="fas fa-sign-out-alt mr-2"></i>Cerrar Sesión
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="bg-green-600 text-white px-6 py-2 rounded-full hover:bg-green-700 transition">
+                    <i class="fas fa-phone mr-2"></i>Llamar ahora
+                </button>
+            </div>
+        </div>
+    </nav>
+</header>
